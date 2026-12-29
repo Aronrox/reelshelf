@@ -2,6 +2,11 @@
 
 Download each version from the [Releases page](https://github.com/Aronrox/reelshelf/releases).
 
+## 1.4.2 (29 December 2026)
+
+- See the app's version number next to its name on the home screen
+- "Made by Aronrox ❤️" at the bottom of the home screen
+
 ## 1.4 (29 December 2026)
 
 - Choose a theme in Settings: light, dark, AMOLED black or the same as your phone
