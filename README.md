@@ -9,7 +9,7 @@
 [![No account](https://img.shields.io/badge/account-none-f2b33d?style=for-the-badge&labelColor=0f1614)](#-private-by-design)
 [![No ads](https://img.shields.io/badge/ads-none-f2b33d?style=for-the-badge&labelColor=0f1614)](#-private-by-design)
 
-<a href="https://github.com/Aronrox/reelshelf/releases/latest/download/ReelShelf.apk"><img src="img/readme/download.png" alt="Download APK" width="260"></a>
+<a href="https://github.com/Aronrox/reelshelf/releases/download/v1.2.1/ReelShelf.1.2.1.apk"><img src="img/readme/download.png" alt="Download APK" width="260"></a>
 
 **[Website](https://aronrox.github.io/reelshelf/)** · **[All releases](https://github.com/Aronrox/reelshelf/releases)** · **[Changelog](CHANGELOG.md)** · **[Privacy](https://aronrox.github.io/reelshelf/privacy.html)**
 
@@ -61,7 +61,7 @@ Read the full [privacy policy](https://aronrox.github.io/reelshelf/privacy.html)
 
 ## 📥 Install
 
-1. On your Android phone, [download the APK](https://github.com/Aronrox/reelshelf/releases/latest/download/ReelShelf.apk).
+1. On your Android phone, [download the APK](https://github.com/Aronrox/reelshelf/releases/download/v1.2.1/ReelShelf.1.2.1.apk).
 2. Open the file. If Android asks, allow installs from your browser.
 3. Open Instagram, share a reel and choose **ReelShelf**.
 
