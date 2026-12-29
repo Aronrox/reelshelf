@@ -2,6 +2,13 @@
 
 Download each version from the [Releases page](https://github.com/Aronrox/reelshelf/releases).
 
+## 1.4.3 (29 December 2026)
+
+- Much smaller download: 1.3 MB instead of 7.8 MB
+- Faster search and saving when you have a lot of saves
+- Opening the app offline no longer uses up a save's automatic tries for its caption and cover. Saves still missing either get fresh tries after you update
+- On Android 14 and newer, captions and covers can finish loading after you close the share sheet
+
 ## 1.4.2 (29 December 2026)
 
 - See the app's version number next to its name on the home screen
