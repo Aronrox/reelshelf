@@ -40,6 +40,10 @@
 <td width="50%" valign="top"><h3>💾 Backup and restore</h3>Save your whole library to one file and bring it back.</td>
 <td width="50%" valign="top"><h3>♾️ No save limit</h3>Keep as many posts and videos as your phone has room for.</td>
 </tr>
+<tr>
+<td width="50%" valign="top"><h3>🌗 Light, dark or AMOLED black</h3>Pick a theme, or let it follow your phone.</td>
+<td width="50%" valign="top"><h3>🏷️ Know where it came from</h3>Each save shows its app or website and opens there.</td>
+</tr>
 </table>
 
 ## 🔗 Works with

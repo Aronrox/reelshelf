@@ -2,6 +2,10 @@
 
 Download each version from the [Releases page](https://github.com/Aronrox/reelshelf/releases).
 
+## 1.4 (29 December 2026)
+
+- Choose a theme in Settings: light, dark, AMOLED black or the same as your phone
+
 ## 1.3 (29 December 2026)
 
 - Save posts and videos from YouTube, X, Threads and TikTok as well as Instagram, with their covers, captions and creators
