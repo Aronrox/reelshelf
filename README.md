@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="img/readme/hero.png" alt="ReelShelf: every reel you save, in the category you pick" width="100%">
+<img src="img/readme/hero.png" alt="ReelShelf: every post and video you save, in the category you pick" width="100%">
 
 <br>
 
@@ -19,16 +19,16 @@
 
 ## 🎬 How it works
 
-1. In Instagram, tap **Share** on a reel and choose **ReelShelf**.
+1. In Instagram, YouTube, X, Threads, TikTok or any other app, tap **Share** and choose **ReelShelf**.
 2. **Tap a category**, or **New category** to make one on the spot.
-3. **Find it later** by category or search, and tap to open it in Instagram.
+3. **Find it later** by category or search, and tap to open the original.
 
 ## ✨ Features
 
 <table>
 <tr>
 <td width="50%" valign="top"><h3>🗂️ Your own categories</h3>Start with seven, then add, rename or delete them as you like.</td>
-<td width="50%" valign="top"><h3>🖼️ Covers and captions</h3>See what each reel is about without opening it.</td>
+<td width="50%" valign="top"><h3>🖼️ Covers and captions</h3>See what each save is about, and which app it came from, without opening it.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><h3>🔎 Search and notes</h3>Search captions, creators and your own notes.</td>
@@ -36,26 +36,30 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><h3>💾 Backup and restore</h3>Save your whole library to one file and bring it back.</td>
-<td width="50%" valign="top"><h3>♾️ No save limit</h3>Keep as many reels as your phone has room for.</td>
+<td width="50%" valign="top"><h3>♾️ No save limit</h3>Keep as many posts and videos as your phone has room for.</td>
 </tr>
 </table>
+
+## 🔗 Works with
+
+**Instagram, YouTube, X, Threads and TikTok**, each with its own cover and caption lookup. Links from any other app or website can be saved too, with whatever preview that page offers.
 
 ## 📱 Screens
 
 <div align="center">
-<img src="img/1-share.png" alt="Sheet asking where a saved reel should go" width="23%">
+<img src="img/1-share.png" alt="Sheet asking where a saved post should go" width="23%">
 <img src="img/2-home.png" alt="Home screen with a grid of categories" width="23%">
-<img src="img/3-category.png" alt="Food category with two saved reels" width="23%">
-<img src="img/4-select.png" alt="Two reels selected, with Move and Delete buttons" width="23%">
+<img src="img/3-category.png" alt="Food category with a saved Instagram post and YouTube video" width="23%">
+<img src="img/4-select.png" alt="Two saves selected, with Move and Delete buttons" width="23%">
 </div>
 
-<sub>Illustrations of the app with sample reels.</sub>
+<sub>Illustrations of the app with sample saves.</sub>
 
 ## 🔒 Private by design
 
 - **No account, ads or tracking.**
 - **Your library stays on your phone.** The developer never receives it.
-- **It goes online only for captions and covers.** To get them, the app opens each link's public page, so Instagram or that website can see the visit.
+- **It goes online only for captions and covers.** To get them, the app contacts the site each link comes from, so that site can see the visit.
 
 Read the full [privacy policy](https://aronrox.github.io/reelshelf/privacy.html).
 
@@ -63,7 +67,7 @@ Read the full [privacy policy](https://aronrox.github.io/reelshelf/privacy.html)
 
 1. On your Android phone, open the [latest release](https://github.com/Aronrox/reelshelf/releases/latest) and tap the **.apk** file under **Assets**.
 2. Open the downloaded file. If Android asks, allow installs from your browser.
-3. Open Instagram, share a reel and choose **ReelShelf**.
+3. Share a post or video from any app and choose **ReelShelf**.
 
 You need Android 8 or later. To update, install the newer APK over the one you have.
 
@@ -72,23 +76,23 @@ You need Android 8 or later. To update, install the newer APK over the one you h
 <details>
 <summary><b>Does it download the videos?</b></summary>
 <br>
-No. It saves a bookmark with the cover and caption. Tapping it opens the reel in Instagram.
+No. It saves a bookmark with the cover and caption. Tapping it opens the original in its own app or your browser.
 </details>
 
 <details>
 <summary><b>Why is a cover or caption missing?</b></summary>
 <br>
-The reel may be private, removed or blocked from previews. The bookmark still works. You can try again from the ⋮ menu, or set your own picture.
+The post may be private, removed or blocked from previews. The bookmark still works. You can try again from the ⋮ menu, or set your own picture.
 </details>
 
 <details>
-<summary><b>Can it import what I've already saved on Instagram?</b></summary>
+<summary><b>Can it import what I've already saved in Instagram or other apps?</b></summary>
 <br>
 Not automatically. You can paste several links at once with <b>Add link</b>.
 </details>
 
 <details>
-<summary><b>What happens to reels when I delete a category?</b></summary>
+<summary><b>What happens to my saves when I delete a category?</b></summary>
 <br>
 They move to <b>Unsorted</b>, unless you choose to delete them too.
 </details>
@@ -103,6 +107,6 @@ If ReelShelf helped you, a ⭐ helps other people find it.
 
 **Made by Aronrox**
 
-<sub>An independent app, not made or endorsed by Instagram or Meta.</sub>
+<sub>An independent app, not made or endorsed by Instagram, YouTube, X, Threads, TikTok or the companies that own them.</sub>
 
 </div>

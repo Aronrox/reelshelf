@@ -2,6 +2,13 @@
 
 Download each version from the [Releases page](https://github.com/Aronrox/reelshelf/releases).
 
+## 1.3 (29 December 2026)
+
+- Save posts and videos from YouTube, X, Threads and TikTok as well as Instagram, with their covers, captions and creators
+- See which app or website each save came from, and search by it
+- Open each save in its own app
+- What you've already saved stays as it is
+
 ## 1.2.1 (29 December 2026)
 
 First public release.
