@@ -6,10 +6,12 @@
 
 [![Latest release](https://img.shields.io/github/v/release/Aronrox/reelshelf?style=for-the-badge&label=release&color=f2b33d&labelColor=0f1614)](https://github.com/Aronrox/reelshelf/releases/latest)
 [![Android 8 or later](https://img.shields.io/badge/Android-8%2B-f2b33d?style=for-the-badge&labelColor=0f1614)](#-install)
-[![No account](https://img.shields.io/badge/account-none-f2b33d?style=for-the-badge&labelColor=0f1614)](#-private-by-design)
+[![No sign-up](https://img.shields.io/badge/sign--up-none-f2b33d?style=for-the-badge&labelColor=0f1614)](#-private-by-design)
 [![No ads](https://img.shields.io/badge/ads-none-f2b33d?style=for-the-badge&labelColor=0f1614)](#-private-by-design)
 
 <a href="https://github.com/Aronrox/reelshelf/releases/latest"><img src="img/readme/download.png" alt="Download APK" width="260"></a>
+
+**No ads. No sign-up.** Install it and start saving.
 
 **[Website](https://aronrox.github.io/reelshelf/)** · **[All releases](https://github.com/Aronrox/reelshelf/releases)** · **[Changelog](CHANGELOG.md)** · **[Privacy](https://aronrox.github.io/reelshelf/privacy.html)**
 
@@ -57,7 +59,7 @@
 
 ## 🔒 Private by design
 
-- **No account, ads or tracking.**
+- **No ads, no sign-up and no tracking.**
 - **Your library stays on your phone.** The developer never receives it.
 - **It goes online only for captions and covers.** To get them, the app contacts the site each link comes from, so that site can see the visit.
 
